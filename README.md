@@ -42,6 +42,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rahul17-cloud/DSA-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Sorting
 |  |
@@ -49,6 +50,7 @@
 | [1096-brace-expansion-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
 | ------- |
@@ -58,6 +60,7 @@
 | [3524-find-x-value-of-array-i](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Geometry
 |  |
@@ -91,6 +94,7 @@
 | [3525-find-x-value-of-array-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3693-climbing-stairs-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3693-climbing-stairs-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3934-smallest-unique-subarray) |
 ## Dynamic Programming
 |  |
