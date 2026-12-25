@@ -59,6 +59,7 @@
 ## Math
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -164,6 +165,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -223,6 +225,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rahul17-cloud/DSA-solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -284,4 +287,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
