@@ -59,6 +59,7 @@
 ## Math
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0060-permutation-sequence) |
 | [0672-bulb-switcher-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/rahul17-cloud/DSA-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -291,4 +292,8 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0672-bulb-switcher-ii) |
+## Recursion
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0060-permutation-sequence) |
 <!---LeetCode Topics End-->
