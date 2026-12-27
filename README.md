@@ -27,6 +27,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -69,6 +70,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3894-traffic-signal-color) |
 ## Geometry
 |  |
 | ------- |
@@ -81,6 +83,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/rahul17-cloud/DSA-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
