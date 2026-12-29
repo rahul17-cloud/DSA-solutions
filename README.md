@@ -104,6 +104,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3693-climbing-stairs-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3693-climbing-stairs-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -124,6 +125,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Segment Tree
@@ -269,6 +271,7 @@
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/rahul17-cloud/DSA-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rahul17-cloud/DSA-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Eulerian Circuit
 |  |
 | ------- |
@@ -297,8 +300,17 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Recursion
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/rahul17-cloud/DSA-solutions/tree/master/0060-permutation-sequence) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/rahul17-cloud/DSA-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
